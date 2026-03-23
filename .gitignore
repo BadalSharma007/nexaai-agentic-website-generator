@@ -1,0 +1,32 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.save
+!.env.example
+
+# Junk version folders created by pip
+=0*/
+
+# Screenshots from agent runs
+screenshot_*.png
+reference_from_url.png
+
+# Reports
+report.json
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# NexaAI Specific
+projects/
+database.db
