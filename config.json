@@ -1,0 +1,97 @@
+{
+  "requirement": "Strictly replicate the VOIDAI blog page design with a 90–95% visual match. Follow exact layout hierarchy, spacing, and component structure. Do NOT introduce new styles or creative variations.",
+
+  "design_system": {
+    "color_palette": {
+      "background": "#080808",
+      "primary_text": "#ffffff",
+      "secondary_text": "#9ca3af",
+      "card_background": "#0f172a",
+      "border": "rgba(255,255,255,0.08)",
+      "cta_background": "#ffffff",
+      "cta_text": "#000000"
+    },
+
+    "typography": {
+      "font_family": "Inter, sans-serif",
+      "heading": {
+        "size": "40–56px",
+        "weight": "700–800",
+        "alignment": "center",
+        "color": "#ffffff"
+      },
+      "subheading": {
+        "size": "16–18px",
+        "weight": "400",
+        "color": "#9ca3af",
+        "alignment": "center"
+      },
+      "body": {
+        "size": "14–16px",
+        "color": "#9ca3af"
+      }
+    }
+  },
+
+  "layout": {
+    "navbar": {
+      "style": "minimal dark",
+      "position": "top fixed",
+      "left": "logo text",
+      "center": ["Services", "Pricing", "Blog", "About", "Contact"],
+      "right": {
+        "type": "button",
+        "label": "Get Template",
+        "style": "solid light background"
+      }
+    },
+
+    "hero_section": {
+      "layout": "centered",
+      "components": [
+        "large bold heading",
+        "small gray subtitle"
+      ],
+      "spacing": "high vertical padding (80–120px)"
+    },
+
+    "blog_section": {
+      "structure": "grid with featured + list",
+      "featured_card": {
+        "type": "large horizontal",
+        "image": "full-width cinematic (AI/robot/tech)",
+        "overlay": "none",
+        "content": [
+          "tag badge",
+          "date (top-right aligned)",
+          "title (bold, large)",
+          "2-line excerpt"
+        ]
+      },
+      "card_style": {
+        "background": "#0f172a",
+        "border": "subtle",
+        "radius": "12–16px",
+        "hover": "slight elevation only (no glow)"
+      }
+    }
+  },
+
+  "constraints": [
+    "NO gradients",
+    "NO glow effects",
+    "NO bright colors",
+    "Maintain ultra-minimal premium aesthetic",
+    "Strict spacing consistency",
+    "Use grid alignment and proper margins",
+    "Images must feel cinematic and AI-themed",
+    "Avoid clutter — high whitespace usage"
+  ],
+
+  "aesthetic": "Premium dark AI SaaS product UI, similar to Framer/Vercel style. Clean, sharp, minimal, and professional.",
+
+  "reference_image": "/Users/badalkr.sharma/Desktop/Screenshot 2026-03-23 at 5.12.56 PM.png",
+  "reference_url": "https://voidai.framer.website/blog#blog",
+
+  "priority": "Use reference_image for layout extraction first, then refine using reference_url."
+}
